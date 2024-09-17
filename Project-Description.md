@@ -13,3 +13,5 @@ Based on the progress we make in the two semesters of the course and how we mana
 -Physical Feeding Trackers.
 -Possible Mobile App that could also send updated alongside original application.
 -Allow for a way that medical records saved to be provided to veterinarians.
+
+We are acting as a startup company with aspirations of working with more and more important clients!
