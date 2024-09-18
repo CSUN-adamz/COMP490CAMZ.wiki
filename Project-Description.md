@@ -1,3 +1,9 @@
+Team CAMZ Members:
+Adrian Carreno (Team Leader)
+Emily Alvarez
+Adam Zuniga
+Hassanudeen Muhammad
+
 Our plan for our Senior Year project is to develop an desktop application that allows for users to manage and organize information on their pets.
 
 We plan for our project to be able to: 
@@ -17,8 +23,4 @@ Based on the progress we make in the two semesters of the course and how we mana
 
 We are acting as a startup company with aspirations of working with more and more important clients!
 
-Team Members:
-Adrian Carreno (Team Leader)
-Emily Alvarez
-Adam Zuniga
-Hassanudeen Muhammad
+
