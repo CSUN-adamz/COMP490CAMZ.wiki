@@ -8,6 +8,7 @@ We plan for our project to be able to:
 -A interface to help users understand and manage their pet’s medication.
 
 
+Our project will be based on Javascript/Python based on our own experience levels on specific languages.
 Based on the progress we make in the two semesters of the course and how we manage the scale of this project, we could also see ourselves developing
 
 -Physical Feeding Trackers.
@@ -15,3 +16,9 @@ Based on the progress we make in the two semesters of the course and how we mana
 -Allow for a way that medical records saved to be provided to veterinarians.
 
 We are acting as a startup company with aspirations of working with more and more important clients!
+
+Team Members:
+Adrian Carreno (Team Leader)
+Emily Alvarez
+Adam Zuniga
+Hassanudeen Muhammad
