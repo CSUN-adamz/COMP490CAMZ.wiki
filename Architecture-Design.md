@@ -1,6 +1,8 @@
 Welcome to our Architecture Design Wiki,
 Images and explanations will be added here! 
 
+-Upon beginning work on our Proof of Concept for this semesters milestone, our team has updated our planned Architecture Design to properly represent how this project will function: 
+
 ![UpdatedArch](https://github.com/user-attachments/assets/e94a4977-7e96-4431-81bd-2e9be8b274fa)
 
 
